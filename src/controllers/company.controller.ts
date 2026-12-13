@@ -37,8 +37,8 @@ export async function updateMine(req: Request, res: Response): Promise<void> {
 export async function getPublicByCode(req: Request, res: Response): Promise<void> {
   const company = await companyService.getByCode(req.params.code as string);
   if (!company) throw new NotFoundError("Company not found");
-  const { companyName, uniqueCode, logo, phoneNumber, address, managerName } = company;
-  sendSuccess(res, { companyName, uniqueCode, logo, phoneNumber, address, managerName });
+  const { companyName, uniqueCode, logo, phoneNumber, address, managerName, themeKey } = company;
+  sendSuccess(res, { companyName, uniqueCode, logo, phoneNumber, address, managerName, themeKey });
 }
 
 export async function update(req: Request, res: Response): Promise<void> {

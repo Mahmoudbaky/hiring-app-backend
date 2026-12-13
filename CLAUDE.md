@@ -25,6 +25,7 @@ pnpm db:studio        # Drizzle Studio UI
 pnpm seed:admin       # create super admin (idempotent)
 pnpm migrate:company-auth [--apply]  # one-off: merge old hiring_*/client_* auth tables into company_*
 pnpm seed:settings    # insert Arabic job titles & qualification types (idempotent)
+pnpm set:company-theme <hiringCompanyId> <themeKey|none> [--apply]  # set a hiring company's frontend brand theme (dry run without --apply)
 ```
 
 ## Environment

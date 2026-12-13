@@ -54,6 +54,9 @@ export const hiringCompanies = pgTable("hiring_companies", {
   managerName: varchar("manager_name", { length: 255 }),
   companyRecord: text("company_record"),
   logo: text("logo"), // Cloudinary URL
+  // Frontend brand theme key (e.g. "alsaedy"); null = default theme.
+  // Set only via `pnpm set:company-theme`, not editable through the API.
+  themeKey: varchar("theme_key", { length: 50 }),
   isActive: boolean("is_active").default(true).notNull(),
   isConfirmed: boolean("is_confirmed").default(false).notNull(),
   otpCode: varchar("otp_code", { length: 64 }), // sha256 hex of the OTP

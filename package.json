@@ -19,7 +19,8 @@
     "seed:admin": "tsx src/scripts/seed-admin.ts",
     "migrate:company-auth": "tsx src/scripts/migrate-company-auth.ts",
     "seed:settings": "tsx src/scripts/seed-settings.ts",
-    "seed:medicine": "tsx src/scripts/seed-medicine.ts"
+    "seed:medicine": "tsx src/scripts/seed-medicine.ts",
+    "set:company-theme": "tsx src/scripts/set-company-theme.ts"
   },
   "dependencies": {
     "@better-auth/infra": "^0.2.5",
